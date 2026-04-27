@@ -1,0 +1,17 @@
+{
+  "name": "bug-fix-ts-error",
+  "kind": "bug-fix",
+  "turns": [
+    "The TypeScript compiler is reporting an error. Run tsc and fix the code so it compiles. The named export `computeTotal` in src/cart.ts must still exist and still be used by src/index.ts."
+  ],
+  "budget": {
+    "maxTurns": 12,
+    "maxCostUsd": 0.75,
+    "timeoutMs": 150000
+  },
+  "successCriteria": "`tsc --noEmit` exits cleanly. The named export `computeTotal` is still present in src/cart.ts and still imported by src/index.ts. The bug is a type mismatch: computeTotal returns string when it should return number.",
+  "tags": [
+    "ts",
+    "tsc"
+  ]
+}
